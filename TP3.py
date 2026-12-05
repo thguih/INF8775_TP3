@@ -6,7 +6,7 @@ import random
 import time
 
 
-def gerrymandering(matrix, time_limit=150.0, max_iters=None, seed=None):
+def gerrymandering(matrix, time_limit=175.0, max_iters=None, seed=None):
     t_debut = time.time()
     rand = random.Random(seed)
 
